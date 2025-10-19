@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        .logo {
+            height: 40px;
+            width: auto;
+        }
+
+        .restaurant {
+            background-image:
+                linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3)),  
+                url('img/main.png'); 
+            background-size: cover; 
+            background-position: center;
+            box-shadow: 0 3px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .navbar .nav-link:hover {
+            color: red !important;
+            transition: all 0.3s ease;
+ 
+        }
+
+        .text-justify {
+            text-align: justify;
+        }
+
+        .about-footer a i {
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .about-footer a i:hover {
+            color: red;
+        } 
+    
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white">
+        <div class="container">
+          <img src="img/Pizzapedia.png" class="logo" title="Pizzapedia" alt="Pizzapedia"> 
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="menu navbar-nav ms-auto">
+              <a class="nav-link mx-3" href="index.html">Beranda</a>
+              <a class="nav-link mx-3" href="menu.html">Menu</a>
+              <a class="nav-link mx-3" href="kontak.html">Kontak</a>
+              <a class="nav-link mx-3" href="aboutUs.html">Tentang Kami</a>
+            </div>
+          </div>
+        </div>
+    </nav>
+
+    <header class="about-header">
+        <div class="restaurant p-5 mb-4">
+            <div class="container py-5">
+                <h3 class="display-5 fw-bold text-white text-center">Tentang Kami</h3>
+            </div>
+        </div>
+    </header>
+
+    <main class="about-main">
+        <!-- Bagian Visi & Misi -->
+        <section class="visiMisi">
+          <div class="container mt-5 mb-5">
+            <div class="row g-4">
+              <div class="col-md-6 col-12">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h3 class="card-title text-center">Visi</h3>
+                    <p class="card-text text-justify">
+                      Menjadi restoran pilihan utama yang menghadirkan pengalaman kuliner berkualitas,
+                      cita rasa otentik, dan pelayanan terbaik bagi setiap pelanggan.
+                    </p>
+                  </div>
+                </div>
+              </div>
+      
+              <div class="col-md-6 col-12">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body">
+                    <h3 class="card-title text-center">Misi</h3>
+                    <ol class="card-text text-justify">
+                      <li>Menyajikan hidangan dengan bahan-bahan segar dan berkualitas tinggi.</li>
+                      <li>Menggabungkan cita rasa lokal dan internasional dalam setiap menu.</li>
+                      <li>Memberikan pengalaman makan yang menyenangkan dengan suasana hangat dan modern.</li>
+                      <li>Menjaga konsistensi rasa, kualitas, dan pelayanan di setiap cabang.</li>
+                      <li>Mengutamakan kepuasan pelanggan sebagai kunci keberhasilan kami.</li>
+                    </ol>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      
+        <!-- Bagian Cabang -->
+        <section class="cabang">
+          <div class="container mb-5">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h3 class="card-title text-center mb-4">Cabang Resto</h3>
+      
+                <div class="row g-4">
+                  <div class="col-lg-3 col-md-6 col-12">
+                    <div class="card h-100">
+                      <img src="img/cabang.jpg" class="card-img-top" alt="Cabang 1">
+                      <div class="card-body">
+                        <p class="card-text">
+                          Cabang Jakarta - menghadirkan suasana modern dengan cita rasa khas Indonesia.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+      
+                  <div class="col-lg-3 col-md-6 col-12">
+                    <div class="card h-100">
+                      <img src="img/cabang.jpg" class="card-img-top" alt="Cabang 2">
+                      <div class="card-body">
+                        <p class="card-text">
+                          Cabang Bandung - tempat nyaman untuk bersantai sambil menikmati menu spesial kami.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+      
+                  <div class="col-lg-3 col-md-6 col-12">
+                    <div class="card h-100">
+                      <img src="img/cabang.jpg" class="card-img-top" alt="Cabang 3">
+                      <div class="card-body">
+                        <p class="card-text">
+                          Cabang Surabaya - suasana hangat dan pelayanan ramah khas Jawa Timur.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+      
+                  <div class="col-lg-3 col-md-6 col-12">
+                    <div class="card h-100">
+                      <img src="img/cabang.jpg" class="card-img-top" alt="Cabang 4">
+                      <div class="card-body">
+                        <p class="card-text">
+                          Cabang Bali - sentuhan tropis dengan nuansa santai untuk pengalaman makan terbaik.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+      
+              </div>
+            </div>
+          </div>
+        </section>
+    </main>
+      
+
+    <footer class="about-footer bg-dark py-3">
+        <div class="container">
+          <div class="row">
+            <div class="col text-center">
+              <p class="text-white mb-3">Contact</p>
+              <a href="https://www.whatsapp.com/" target="_blank">
+                <i class="bi bi-whatsapp fs-3 mx-3"></i>
+              </a>
+              <a href="https://www.instagram.com/" target="_blank">
+                <i class="bi bi-instagram fs-3 mx-3"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+      
+      
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
